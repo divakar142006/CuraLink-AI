@@ -8,7 +8,7 @@ export default defineConfig(({ mode }) => {
     mode === "github-pages" || process.env.GITHUB_ACTIONS === "true";
 
   return {
-    base: isGitHubPagesBuild ? "/Home-services-website/" : "/",
+    base: isGitHubPagesBuild ? "/CuraLink-AI/" : "/",
     plugins: [react()],
   };
 });
